@@ -10,16 +10,9 @@ const projects = [
     image: "/images/1_4rpON7pS0x3zcWgBY1ZO-g.webp",
     link: "https://drive.google.com/file/d/1LHPqEyTOPvyoC4c6mANjwtdeGkjZKLlj/view?usp=sharing",
   },
+  
   {
     id: 1,
-    title: "Agency Website",
-    description:
-      "Modern digital agency website built with React and Tailwind CSS, featuring smooth animations and a responsive layout.",
-    image: "/images/adhive-bkg.webp",
-    link: "https://agency-iota-lemon.vercel.app/",
-  },
-  {
-    id: 2,
     title: "Basta E-Commerce Platform",
     description:
       "A production e-commerce platform developed at Ionbit, featuring a responsive interface, Zustand state management, and RESTful API integration. Currently in the testing phase.",
@@ -27,15 +20,31 @@ const projects = [
     link: "https://bs6a.com/",
   },
   {
+    id: 2,
+    title: "Pharmacy Management System",
+    description:
+      "A complete desktop Pharmacy Management System featuring inventory, sales, barcode scanning, and reporting. Built with Next.js, TypeScript, Node.js, Express, and SQLite.",
+    image: "public/images/16853535143078.jpg",
+    link: "https://drive.google.com/file/d/1GAdUMQVaNTIdfUGWCKlnte8oWiIVEkHy/view",
+  },
+  {
     id: 3,
+    title: "Agency Website",
+    description:
+      "Modern digital agency website built with React and Tailwind CSS, featuring smooth animations and a responsive layout.",
+    image: "/images/adhive-bkg.webp",
+    link: "https://agency-iota-lemon.vercel.app/",
+  },
+  {
+    id: 4,
     title: "Medical Website (Graduation Project)",
     description:
-  "Graduation project at the Faculty of Science, Minya University. A modern travel website built with React.js",   
+  "Graduation project at the Faculty of Science, Minya University.Medical website built with React.js",   
    image: "/images/special-img.webp",
     link: "https://g-project-two.vercel.app/",
   },
   {
-    id: 4,
+    id: 5,
     title: "travel-site",
     description:
       "Nomadica – Travel landing page built with Next.js, showcasing top destinations with modern design and smooth animations.",
@@ -43,7 +52,7 @@ const projects = [
     link: "https://travel-site-aqbl.vercel.app/",
   },
   {
-    id: 5,
+    id: 6,
     title: "E-Commerce Website",
     description:
       "Graduation project for the Front-End Development Diploma at Route Academy. An e-commerce platform built with React and Redux",
@@ -52,7 +61,7 @@ const projects = [
   },
   
   {
-    id: 6,
+    id: 7,
     title: "Movies App",
     description:
       "A movie browsing app that fetches real-time data from an API, with search, filtering, and detailed pages built using React.",
@@ -60,7 +69,7 @@ const projects = [
     link: "https://movies-nine-lovat.vercel.app/",
   },
    {
-  id: 7,
+  id: 8,
   title: "ai-headshot",
 description: "Turn any selfie into a professional headshot with Cloudinary generative AI, built with React and TypeScript.",
   image: "/images/images.jfif",
@@ -68,7 +77,7 @@ description: "Turn any selfie into a professional headshot with Cloudinary gener
 },
   
   {
-    id:8,
+    id:9,
     title: "Games Hub",
     description:
       "A fun games listing website displaying trending and popular games with categories and responsive design.",
@@ -76,7 +85,7 @@ description: "Turn any selfie into a professional headshot with Cloudinary gener
     link: "https://eslam1fadl.github.io/Games/",
   },
   {
-    id: 9,
+    id: 10,
     title: "Global Weather App",
     description:
       "A weather app that provides real-time weather updates for any city worldwide using OpenWeather API.",
@@ -84,7 +93,7 @@ description: "Turn any selfie into a professional headshot with Cloudinary gener
     link: "https://eslam1fadl.github.io/Global-Weather/",
   },
   {
-    id: 10,
+    id: 11,
     title: "Daniels Portfolio",
     description:
       "A responsive personal portfolio template built with HTML, CSS, and JavaScript showcasing animations and sections.",
@@ -92,7 +101,7 @@ description: "Turn any selfie into a professional headshot with Cloudinary gener
     link: "https://eslam1fadl.github.io/Daniels/",
   },
   {
-    id: 11,
+    id: 12,
     title: "Notes Backend API",
     description:
       "A Node.js and Express backend project for managing notes with CRUD operations and MongoDB integration.",
@@ -100,7 +109,7 @@ description: "Turn any selfie into a professional headshot with Cloudinary gener
     link: "https://github.com/pjs-backend/project_notes",
   },
   {
-    id: 12,
+    id: 13,
     title: "Saraha Clone Backend",
     description:
       "A backend system built with Express and MongoDB that mimics the Saraha anonymous messaging platform.",

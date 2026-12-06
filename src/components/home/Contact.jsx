@@ -23,8 +23,8 @@ const Contact = () => {
         transition={{ duration: 0.8, delay: 0.3 }}
       >
         I'm <span className="text-[#FFB347] font-semibold">Eslam Fadl</span>, a
-        <span className="text-[#3B82F6] font-semibold"> Frontend Developer</span>
-        learning <span className="text-[#FFB347] font-semibold">Backend</span>
+        <span className="text-[#3B82F6] font-semibold"> Frontend Developer </span>
+        learning <span className="text-[#FFB347] font-semibold">Backend </span>
         to become full-stack. Let’s build something great together!
       </motion.p>
 

@@ -5,11 +5,11 @@ import { motion } from 'framer-motion'
 const projects = [
   {
     id: 1,
-    title: "Agency Website",
+    title: "Pharmacy Management System",
     description:
-      "Modern digital agency website built with React and Tailwind CSS, featuring smooth animations and a responsive layout.",
-    image: "/images/adhive-bkg.webp",
-    link: "https://agency-iota-lemon.vercel.app/",
+      "A complete desktop Pharmacy Management System featuring inventory, sales, barcode scanning, and reporting. Built with Next.js, TypeScript, Node.js, Express, and SQLite.",
+    image: "public/images/16853535143078.jpg",
+    link: "https://drive.google.com/file/d/1GAdUMQVaNTIdfUGWCKlnte8oWiIVEkHy/view",
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ const projects = [
     id: 3,
     title: "Medical Website (Graduation Project)",
     description:
-      "Graduation project at the Faculty of Science, Minya University. A modern travel website built with React.js",
+      "Graduation project at the Faculty of Science, Minya University. Medical website built with React.js",
     image: "/images/special-img.webp",
     link: "https://g-project-two.vercel.app/",
   }
