@@ -65,20 +65,20 @@ The site showcases projects, skills, and contact information within an elegant, 
 
 | # | Project | Technologies | Link |
 |---|---------|-------------|------|
-| 1 | Clinic Management System | Desktop App | [View](https://drive.google.com/file/d/1LHPqEyTOPvyoC4c6mANjwtdeGkjZKLlj/view) |
-| 2 | Agency Website | React, Tailwind CSS | [View](https://agency-iota-lemon.vercel.app/) |
-| 3 | Basta E-Commerce Platform | React, Zustand, REST API | [View](https://bs6a.com/) |
-| 4 | Medical Website *(Graduation Project)* | React.js | [View](https://g-project-two.vercel.app/) |
-| 5 | Nomadica Travel Site | Next.js | [View](https://travel-site-aqbl.vercel.app/) |
-| 6 | E-Commerce *(Route Academy)* | React, Redux | [View](https://ecommerce-wheat-eight-45.vercel.app/) |
-| 7 | Movies App | React, API Integration | [View](https://movies-nine-lovat.vercel.app/) |
-| 8 | Games Hub | HTML, CSS, JS | [View](https://eslam1fadl.github.io/Games/) |
-| 9 | Global Weather App | OpenWeather API | [View](https://eslam1fadl.github.io/Global-Weather/) |
-| 10 | Daniels Portfolio Template | HTML, CSS, JS | [View](https://eslam1fadl.github.io/Daniels/) |
-| 11 | Notes Backend API | Node.js, Express, MongoDB | [View](https://github.com/pjs-backend/project_notes) |
-| 12 | Saraha Clone Backend | Express, MongoDB | [View](https://github.com/pjs-backend/saraha_project) |
+| 1 | Dawaya Pharmacy Management System | Next.js, TypeScript, Node.js, Express, SQLite, Tailwind CSS | [View](https://github.com/eslam1fadl/Dawia-Pharmacy-Management-System) |
+| 2 | Clinic Management System | Desktop App | [View](https://drive.google.com/file/d/1LHPqEyTOPvyoC4c6mANjwtdeGkjZKLlj/view) |
+| 3 | Agency Website | React, Tailwind CSS | [View](https://agency-iota-lemon.vercel.app/) |
+| 4 | Basta E-Commerce Platform | React, Zustand, REST API | [View](https://bs6a.com/) |
+| 5 | Medical Website *(Graduation Project)* | React.js | [View](https://g-project-two.vercel.app/) |
+| 6 | Nomadica Travel Site | Next.js | [View](https://travel-site-aqbl.vercel.app/) |
+| 7 | E-Commerce *(Route Academy)* | React, Redux | [View](https://ecommerce-wheat-eight-45.vercel.app/) |
+| 8 | Movies App | React, API Integration | [View](https://movies-nine-lovat.vercel.app/) |
+| 9 | Games Hub | HTML, CSS, JS | [View](https://eslam1fadl.github.io/Games/) |
+| 10 | Global Weather App | OpenWeather API | [View](https://eslam1fadl.github.io/Global-Weather/) |
+| 11 | Daniels Portfolio Template | HTML, CSS, JS | [View](https://eslam1fadl.github.io/Daniels/) |
+| 12 | Notes Backend API | Node.js, Express, MongoDB | [View](https://github.com/pjs-backend/project_notes) |
+| 13 | Saraha Clone Backend | Express, MongoDB | [View](https://github.com/pjs-backend/saraha_project) |
 
----
 
 ## 🛠️ Tech Stack
 
