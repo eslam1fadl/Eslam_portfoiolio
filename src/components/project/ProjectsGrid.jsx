@@ -24,7 +24,7 @@ const projects = [
     title: "Pharmacy Management System",
     description:
       "A complete desktop Pharmacy Management System featuring inventory, sales, barcode scanning, and reporting. Built with Next.js, TypeScript, Node.js, Express, and SQLite.",
-    image: "public/images/16853535143078.jpg",
+    image: "/images/16853535143078.jpg",
     link: "https://drive.google.com/file/d/1GAdUMQVaNTIdfUGWCKlnte8oWiIVEkHy/view",
   },
   {
