@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState, useRef, useLayoutEffect } from 'react'
 import { NavLink } from 'react-router-dom'
 import { motion } from 'framer-motion'
 
@@ -44,9 +44,82 @@ const containerVariants = {
 const cardVariants = {
   hidden: { opacity: 0, y: 50, scale: 0.9 },
   visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.6, ease: "easeOut" } },
-  hover: { scale: 1.05, y: -10, rotate: 1, transition: { duration: 0.3, ease: "easeInOut" } },
 }
 
+/* ---------- Card (with Show more / Show less) ---------- */
+const ProjectCard = ({ project }) => {
+  const [expanded, setExpanded] = useState(false)
+  const [isLong, setIsLong] = useState(false)
+  const textRef = useRef(null)
+
+  // يتأكد هل النص فعلاً أطول من 3 سطور
+  useLayoutEffect(() => {
+    const check = () => {
+      const el = textRef.current
+      if (el && !expanded) setIsLong(el.scrollHeight > el.clientHeight + 1)
+    }
+    check()
+    window.addEventListener('resize', check)
+    return () => window.removeEventListener('resize', check)
+  }, [project.description, expanded])
+
+  return (
+    <motion.div
+      variants={cardVariants}
+      whileHover={{ scale: 1.03, boxShadow: "0px 0px 25px #3B82F6" }}
+      transition={{ duration: 0.3 }}
+      className="bg-[#1A1A2E] rounded-2xl shadow-lg overflow-hidden flex flex-col"
+    >
+      <img
+        src={project.image}
+        alt={project.title}
+        className="w-full h-48 object-cover"
+        referrerPolicy="no-referrer"
+        loading="eager"
+        onError={(e) => {
+          e.currentTarget.onerror = null
+          e.currentTarget.src = "/images/fallback.jpg"
+        }}
+      />
+
+      <div className="p-6 flex flex-col flex-1 min-h-[230px]">
+        <h3 className="text-xl font-bold text-[#FFB347] mb-2">
+          {project.title}
+        </h3>
+
+        <p
+          ref={textRef}
+          className={`text-gray-300 text-sm leading-relaxed ${
+            expanded ? 'max-h-40 overflow-y-auto pr-2' : 'line-clamp-3'
+          }`}
+        >
+          {project.description}
+        </p>
+
+        {(isLong || expanded) && (
+          <button
+            onClick={() => setExpanded((v) => !v)}
+            className="text-[#3B82F6] text-sm font-semibold my-2 w-fit hover:underline"
+          >
+            {expanded ? 'Show less' : 'Show more'}
+          </button>
+        )}
+
+        <motion.a
+          href={project.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          whileHover={{ scale: 1.05 }}
+          className="mt-auto bg-[#FFB347] text-[#0E0B16] px-4 py-2 rounded-full font-semibold text-sm w-fit hover:bg-[#ffca66] transition duration-300"
+        >
+          View Project
+        </motion.a>
+      </div>
+    </motion.div>
+  )
+}
+
+/* ---------- Section ---------- */
 const FeaturedProjects = () => {
   return (
     <section id='projects' className="bg-[#0E0B16] text-[#F8F9FA] py-16 px-6 md:px-20 min-h-screen">
@@ -70,47 +143,10 @@ const FeaturedProjects = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ amount: 0.2 }}
-        className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3"
+        className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 items-start"
       >
         {projects.map((project) => (
-          <motion.div
-            key={project.id}
-            variants={cardVariants}
-            whileHover={{ scale: 1.05, boxShadow: "0px 0px 25px #3B82F6" }}
-            transition={{ duration: 0.3 }}
-            className="bg-[#1A1A2E] rounded-2xl shadow-lg overflow-hidden cursor-pointer"
-          >
-            <img
-              src={project.image}
-              alt={project.title}
-              className="w-full h-48 object-cover"
-              referrerPolicy="no-referrer"
-              loading="eager"
-              onError={(e) => {
-                e.currentTarget.onerror = null;
-                e.currentTarget.src = "/images/fallback.jpg";
-              }}
-            />
-            <div className="p-6 flex flex-col justify-between h-[230px]">
-              <div>
-                <h3 className="text-xl font-bold text-[#FFB347] mb-2">
-                  {project.title}
-                </h3>
-                <p className="text-gray-300 text-sm leading-relaxed">
-                  {project.description}
-                </p>
-              </div>
-              <motion.a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                whileHover={{ scale: 1.05 }}
-                className="mt-4 bg-[#FFB347] text-[#0E0B16] px-4 py-2 rounded-full font-semibold text-sm w-fit hover:bg-[#ffca66] transition duration-300"
-              >
-                View Project
-              </motion.a>
-            </div>
-          </motion.div>
+          <ProjectCard key={project.id} project={project} />
         ))}
       </motion.div>
 
